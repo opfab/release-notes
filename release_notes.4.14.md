@@ -35,7 +35,7 @@
 - amqplib 2.4.0
 - axios 1.21.1
 - express 5.3.0
-- fast-xml-parser 5.12.0
+- fast-xml-parser 5.12.1
 - globals 17.14.0
 - jsdom 31.0.1
 - mailparser 3.14.2
