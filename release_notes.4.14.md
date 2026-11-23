@@ -25,6 +25,7 @@
 - kafka-clients 8.4.0-ce
 - micrometer-registry-prometheus 1.17.2
 - mongodb-driver-sync 5.14.0
+- openjdk : 21.0.13.1-jre
 - spring boot 4.1.2
 - spring security 7.1.2
 
