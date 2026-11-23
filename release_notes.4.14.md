@@ -11,7 +11,7 @@
 ## Frontend
 
 - ag-grid 36.3.0
-- angular 22.2.4
+- angular 22.3.0
 
 ## Backend 
 
