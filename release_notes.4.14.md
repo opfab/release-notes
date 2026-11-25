@@ -41,7 +41,7 @@
 - jsdom 31.0.1
 - mailparser 3.14.2
 - mongodb 7.8.0
-- nodemailer 10.6.0
+- nodemailer 10.6.1
 - node.js 26.13.0
 - rimraf 6.1.4
 
