@@ -47,7 +47,7 @@
 
 ## Command Line Interface (CLI)
 
-- tar 7.5.23
+- tar 7.5.24
  
 ## Misc
 
