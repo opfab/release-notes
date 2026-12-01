@@ -39,7 +39,7 @@
 - fast-xml-parser 5.12.1
 - globals 17.14.0
 - jsdom 31.0.1
-- mailparser 3.14.2
+- mailparser 3.15.1
 - mongodb 7.8.0
 - nodemailer 10.6.1
 - node.js 26.13.0
