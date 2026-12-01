@@ -51,4 +51,4 @@
  
 ## Misc
 
-- rabbitmq 4.4.0
+- rabbitmq 4.4.1
