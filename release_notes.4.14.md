@@ -42,7 +42,7 @@
 - mailparser 3.15.1
 - mongodb 7.8.0
 - nodemailer 10.6.2
-- node.js 26.13.0
+- node.js 26.14.0
 - rimraf 6.1.4
 
 ## Command Line Interface (CLI)
