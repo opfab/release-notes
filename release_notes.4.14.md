@@ -1,6 +1,8 @@
 
 
 # Features
+
+Do not bypass entity membership check for external application when sending cards (except when explicitly configured)
   
 # Bugs
 
