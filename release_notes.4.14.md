@@ -40,7 +40,7 @@
 - globals 17.14.0
 - jsdom 31.0.1
 - mailparser 3.15.1
-- mongodb 7.8.0
+- mongodb 7.9.1
 - nodemailer 10.6.2
 - node.js 26.14.0
 - rimraf 6.1.4
