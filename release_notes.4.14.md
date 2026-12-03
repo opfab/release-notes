@@ -41,7 +41,7 @@ Do not bypass entity membership check for external application when sending card
 - fast-xml-parser 5.12.1
 - globals 17.14.0
 - jsdom 31.0.1
-- mailparser 3.15.1
+- mailparser 3.15.2
 - mongodb 7.9.1
 - nodemailer 10.6.2
 - node.js 26.14.0
