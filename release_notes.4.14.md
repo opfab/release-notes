@@ -36,7 +36,7 @@ Do not bypass entity membership check for external application when sending card
 
 - amqp-connection-manager 5.0.1
 - amqplib 2.4.1
-- axios 1.21.1
+- axios 1.22.0
 - express 5.3.0
 - fast-xml-parser 5.12.1
 - globals 17.14.0
