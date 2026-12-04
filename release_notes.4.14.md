@@ -39,7 +39,7 @@ Do not bypass entity membership check for external application when sending card
 - axios 1.22.0
 - express 5.3.0
 - fast-xml-parser 5.12.1
-- globals 17.14.0
+- globals 17.15.0
 - jsdom 31.0.1
 - mailparser 3.15.2
 - mongodb 7.10.0
