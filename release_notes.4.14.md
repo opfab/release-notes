@@ -13,7 +13,7 @@ Do not bypass entity membership check for external application when sending card
 ## Frontend
 
 - ag-grid 36.3.0
-- angular 22.3.2
+- angular 22.3.3
 - angular-oauth2-oidc 22.0.2
 
 ## Backend 
