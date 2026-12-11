@@ -50,7 +50,7 @@
 - mongodb-driver-sync 5.13.0
 - netty 4.2.15.Final
 - rabbitMQ 5.37.0
-- spring boot 4.1.1
+- spring boot 4.2.0
 - spring security 7.1.1 
 - tomcat 4.0.22
 
