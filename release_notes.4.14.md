@@ -51,7 +51,7 @@ Do not bypass entity membership check for external application when sending card
 
 ## Command Line Interface (CLI)
 
-- tar 8.1.5
+- tar 8.1.7
  
 ## Misc
 
