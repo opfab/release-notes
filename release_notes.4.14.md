@@ -29,7 +29,7 @@ Do not bypass entity membership check for external application when sending card
 - micrometer-registry-prometheus 1.18.0
 - mongodb-driver-sync 5.16.0
 - openjdk : 21.0.13.1-jre
-- spring boot 4.1.2
+- spring boot 4.2.0
 - spring security 7.1.2
 
 
