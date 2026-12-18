@@ -45,7 +45,7 @@ Do not bypass entity membership check for external application when sending card
 - mailparser 3.15.4
 - mongodb 7.10.0
 - nodemailer 10.6.6
-- node.js 26.14.0
+- node.js 26.15.1
 - rimraf 6.1.4
 - typescript 6.0.3
 
