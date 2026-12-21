@@ -56,5 +56,5 @@ Do not bypass entity membership check for external application when sending card
 ## Misc
 
 - mongodb 7.0.50
-- nginx :1.31.10
+- nginx 1.31.10
 - rabbitmq 4.4.1
