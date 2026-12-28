@@ -6,6 +6,8 @@ Do not bypass entity membership check for external application when sending card
   
 # Bugs
 
+- #10097 : Imap configuration shall not be mandatory for email gateway
+
 # Tasks
   
 # Dependencies upgrade
